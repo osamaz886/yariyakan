@@ -43,6 +43,7 @@
   .team { display:flex; align-items:center; gap:10px; font-size:15px; padding:4px 0; }
   .badge { width:32px; height:32px; border-radius:50%; display:grid; place-items:center; flex:none;
     font-weight:bold; color:#fff; border:2px solid rgba(255,255,255,.35); }
+  .score { margin-inline-start:auto; font-size:20px; }
   .side { text-align:center; min-width:92px; border-inline-start:1px solid var(--line); padding-inline-start:10px; }
   .time { font-size:20px; font-weight:bold; direction:ltr; }
   .state { font-size:12px; color:var(--muted); margin-top:5px; }
@@ -102,7 +103,7 @@
       <button class="btn" id="refresh">🔄 نوێکردنەوەی یارییەکان</button>
       <button class="btn" id="share">📤 هاوبەشی بکە</button>
       <div class="state" id="msg"></div></div>
-    <div class="box"><h3>دەربارە</h3><div class="state">بەبێ ڕیکلام. کاتەکان بە کاتی هەولێرن. بۆ دانانی لۆگۆ، کرتە لە بازنەی تیمەکە بکە. دۆخی یاری بەپێی کات خەمڵێنراوە.</div></div>
+    <div class="box"><h3>دەربارە</h3><div class="state">بەبێ ڕیکلام. کاتەکان بە کاتی هەولێرن. بۆ دانانی لۆگۆ، کرتە لە بازنەی تیمەکە بکە. ئەنجامەکان لە football-data.org وەردەگیرێن و لەوانەیە کەمێک دوا بکەون.</div></div>
   </section>
 </main>
 
@@ -138,11 +139,17 @@ const crest = (n,url) => {
 const clock = s => [Math.floor(s/3600), Math.floor(s%3600/60), s%60].map(n => String(n).padStart(2,"0")).join(":");
 const label = { live:"دەستی پێکردووە", soon:"چاوەڕوانە", done:"تەواوبووە" };
 
+const special = { PAUSED:"پشوو", POSTPONED:"دواخرا", CANCELLED:"هەڵوەشایەوە", SUSPENDED:"وەستێنرا" };
+const goals = n => n == null ? "" : `<b class="score">${Number(n)}</b>`;
+
 function current(){
   const now = Date.now();
   return [...matches, ...mine].map(m => {
     const kick = new Date(`${m.date}T${m.t}:00+03:00`).getTime();
-    const state = now < kick ? "soon" : now - kick < 115*60e3 ? "live" : "done";
+    const st = m.status;
+    const state = ["FINISHED","AWARDED","POSTPONED","CANCELLED","SUSPENDED"].includes(st) ? "done"
+      : ["IN_PLAY","PAUSED"].includes(st) ? "live"
+      : now < kick ? "soon" : now - kick < 115*60e3 ? "live" : "done";
     return { ...m, kick, state };
   }).filter(m => m.date === today() || m.state === "live").sort((a,b) => a.kick - b.kick);
 }
@@ -165,8 +172,8 @@ function render(){
     [...new Set(shown.map(m => m.league))].forEach(l => {
       html += `<h2>${esc(l)}</h2>` + shown.filter(m => m.league === l).map(m => `
         <article class="match ${m.state}">
-          <div><div class="team">${crest(m.a,m.logoA)}${esc(m.a)}</div><div class="team">${crest(m.b,m.logoB)}${esc(m.b)}</div></div>
-          <div class="side"><div class="time">${esc(m.t)}</div><div class="state">${label[m.state]}</div>
+          <div><div class="team">${crest(m.a,m.logoA)}${esc(m.a)}${goals(m.sa)}</div><div class="team">${crest(m.b,m.logoB)}${esc(m.b)}${goals(m.sb)}</div></div>
+          <div class="side"><div class="time">${esc(m.t)}</div><div class="state">${special[m.status] || label[m.state]}</div>
             ${m.state === "soon" ? `<div class="cd" data-kick="${m.kick}"></div>` : ""}
             <button class="star ${favs.includes(idOf(m)) ? "on" : ""}" data-fav="${esc(idOf(m))}" aria-label="دڵخواز">★</button>
             ${m.own ? `<br><button class="del" data-del="${esc(idOf(m))}">سڕینەوە</button>` : ""}</div>
@@ -175,7 +182,7 @@ function render(){
     $("list").innerHTML = html || `<div class="empty">هیچ یارییەک لێرە نییە</div>`;
   }
   document.querySelectorAll(".cd").forEach(x => x.textContent = clock(Math.ceil((x.dataset.kick - Date.now())/1000)));
-  if (top) $("count").textContent = next ? clock(Math.ceil((next.kick - Date.now())/1000)) : top.t;
+  if (top) $("count").textContent = next ? clock(Math.ceil((next.kick - Date.now())/1000)) : (top.sa == null ? top.t : `${top.sb} - ${top.sa}`);
 }
 
 $("tabs").onclick = e => {
@@ -188,7 +195,8 @@ $("tabs").onclick = e => {
 
 async function load(){
   try {
-    const r = await fetch("matches.json", { cache:"no-cache" });
+    let r = await fetch("https://raw.githubusercontent.com/osamaz886/yariyakan/main/matches.json", { cache:"no-cache" }).catch(() => null);
+    if (!r || !r.ok) r = await fetch("matches.json", { cache:"no-cache" });
     if (!r.ok) throw new Error(r.status);
     matches = await r.json();
     render();

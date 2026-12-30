@@ -1,5 +1,5 @@
-const CACHE = "matches-v4";
-const FILES = ["./", "index.html", "manifest.webmanifest", "matches.json", "icon-192.png", "icon-512.png", "logo.svg"];
+const CACHE = "matches-v5";
+const FILES = ["./", "index.html", "manifest.webmanifest", "icon-192.png", "icon-512.png", "logo.svg"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
