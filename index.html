@@ -44,6 +44,7 @@
   .badge { width:32px; height:32px; border-radius:50%; display:grid; place-items:center; flex:none;
     font-weight:bold; color:#fff; border:2px solid rgba(255,255,255,.35); }
   .score { margin-inline-start:auto; font-size:20px; }
+  .tod { grid-column:1 / -1; text-align:center; text-decoration:none; color:#04120c; background:var(--green); border-radius:12px; padding:8px; font-weight:bold; font-size:13px; }
   .side { text-align:center; min-width:92px; border-inline-start:1px solid var(--line); padding-inline-start:10px; }
   .time { font-size:20px; font-weight:bold; direction:ltr; }
   .state { font-size:12px; color:var(--muted); margin-top:5px; }
@@ -142,6 +143,10 @@ const label = { live:"دەستی پێکردووە", soon:"چاوەڕوانە", d
 const special = { PAUSED:"پشوو", POSTPONED:"دواخرا", CANCELLED:"هەڵوەشایەوە", SUSPENDED:"وەستێنرا" };
 const goals = n => n == null ? "" : `<b class="score">${Number(n)}</b>`;
 
+const BEIN = ["خولی ئینگلیزی","خولی ئیسپانی","خولی فەڕەنسی","چامپیۆنز لیگ"];
+const watch = m => BEIN.includes(m.league) && m.state !== "done"
+  ? `<a class="tod" href="https://www.tod.tv" target="_blank" rel="noopener">▶ beIN SPORTS — TOD</a>` : "";
+
 function current(){
   const now = Date.now();
   return [...matches, ...mine].map(m => {
@@ -177,7 +182,7 @@ function render(){
             ${m.state === "soon" ? `<div class="cd" data-kick="${m.kick}"></div>` : ""}
             <button class="star ${favs.includes(idOf(m)) ? "on" : ""}" data-fav="${esc(idOf(m))}" aria-label="دڵخواز">★</button>
             ${m.own ? `<br><button class="del" data-del="${esc(idOf(m))}">سڕینەوە</button>` : ""}</div>
-        </article>`).join("");
+        ${watch(m)}</article>`).join("");
     });
     $("list").innerHTML = html || `<div class="empty">هیچ یارییەک لێرە نییە</div>`;
   }
