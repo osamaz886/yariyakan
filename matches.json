@@ -14,18 +14,6 @@
  {
   "date": "2027-01-01",
   "t": "18:00",
-  "a": "Birmingham",
-  "b": "Portsmouth",
-  "league": "چامپیۆنشیپ",
-  "logoA": "https://crests.football-data.org/332.png",
-  "logoB": "https://crests.football-data.org/325.png",
-  "status": "FINISHED",
-  "sa": 2,
-  "sb": 1
- },
- {
-  "date": "2027-01-01",
-  "t": "18:00",
   "a": "Southampton",
   "b": "Cardiff",
   "league": "چامپیۆنشیپ",
@@ -74,13 +62,13 @@
  {
   "date": "2027-01-01",
   "t": "18:00",
-  "a": "Middlesbrough",
-  "b": "Preston NE",
+  "a": "Birmingham",
+  "b": "Portsmouth",
   "league": "چامپیۆنشیپ",
-  "logoA": "https://crests.football-data.org/343.png",
-  "logoB": "https://crests.football-data.org/1081.png",
+  "logoA": "https://crests.football-data.org/332.png",
+  "logoB": "https://crests.football-data.org/325.png",
   "status": "FINISHED",
-  "sa": 7,
+  "sa": 2,
   "sb": 1
  },
  {
@@ -133,6 +121,18 @@
  },
  {
   "date": "2027-01-01",
+  "t": "18:00",
+  "a": "Middlesbrough",
+  "b": "Preston NE",
+  "league": "چامپیۆنشیپ",
+  "logoA": "https://crests.football-data.org/343.png",
+  "logoB": "https://crests.football-data.org/1081.png",
+  "status": "FINISHED",
+  "sa": 7,
+  "sb": 1
+ },
+ {
+  "date": "2027-01-01",
   "t": "20:30",
   "a": "Burnley",
   "b": "Sheffield Utd",
@@ -163,9 +163,9 @@
   "league": "خولی ئیتاڵی",
   "logoA": "https://crests.football-data.org/104.png",
   "logoB": "https://crests.football-data.org/107.png",
-  "status": "TIMED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 2,
+  "sb": 1
  },
  {
   "date": "2027-01-02",
@@ -175,9 +175,9 @@
   "league": "خولی ئینگلیزی",
   "logoA": "https://crests.football-data.org/397.png",
   "logoB": "https://crests.football-data.org/66.png",
-  "status": "TIMED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 4,
+  "sb": 2
  },
  {
   "date": "2027-01-02",
@@ -187,21 +187,9 @@
   "league": "خولی ئیسپانی",
   "logoA": "https://crests.football-data.org/87.png",
   "logoB": "https://crests.football-data.org/78.png",
-  "status": "TIMED",
-  "sa": null,
-  "sb": null
- },
- {
-  "date": "2027-01-02",
-  "t": "17:00",
-  "a": "Torino",
-  "b": "Venezia FC",
-  "league": "خولی ئیتاڵی",
-  "logoA": "https://crests.football-data.org/586.png",
-  "logoB": "https://crests.football-data.org/454.png",
-  "status": "TIMED",
-  "sa": null,
-  "sb": null
+  "status": "IN_PLAY",
+  "sa": 1,
+  "sb": 2
  },
  {
   "date": "2027-01-02",
@@ -211,9 +199,21 @@
   "league": "خولی ئیتاڵی",
   "logoA": "https://crests.football-data.org/99.png",
   "logoB": "https://crests.football-data.org/110.png",
-  "status": "TIMED",
-  "sa": null,
-  "sb": null
+  "status": "IN_PLAY",
+  "sa": 2,
+  "sb": 1
+ },
+ {
+  "date": "2027-01-02",
+  "t": "17:00",
+  "a": "Torino",
+  "b": "Venezia FC",
+  "league": "خولی ئیتاڵی",
+  "logoA": "https://crests.football-data.org/586.png",
+  "logoB": "https://crests.football-data.org/454.png",
+  "status": "IN_PLAY",
+  "sa": 1,
+  "sb": 1
  },
  {
   "date": "2027-01-02",
@@ -446,11 +446,11 @@
  {
   "date": "2027-01-03",
   "t": "17:00",
-  "a": "Udinese",
-  "b": "Atalanta",
-  "league": "خولی ئیتاڵی",
-  "logoA": "https://crests.football-data.org/115.png",
-  "logoB": "https://crests.football-data.org/102.png",
+  "a": "چێڵسی",
+  "b": "نیوکاسڵ",
+  "league": "خولی ئینگلیزی",
+  "logoA": "https://crests.football-data.org/61.png",
+  "logoB": "https://crests.football-data.org/67.png",
   "status": "TIMED",
   "sa": null,
   "sb": null
@@ -458,11 +458,11 @@
  {
   "date": "2027-01-03",
   "t": "17:00",
-  "a": "چێڵسی",
-  "b": "نیوکاسڵ",
-  "league": "خولی ئینگلیزی",
-  "logoA": "https://crests.football-data.org/61.png",
-  "logoB": "https://crests.football-data.org/67.png",
+  "a": "Udinese",
+  "b": "Atalanta",
+  "league": "خولی ئیتاڵی",
+  "logoA": "https://crests.football-data.org/115.png",
+  "logoB": "https://crests.football-data.org/102.png",
   "status": "TIMED",
   "sa": null,
   "sb": null
