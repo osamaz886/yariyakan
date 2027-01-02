@@ -7,7 +7,7 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/384.png",
   "logoB": "https://crests.football-data.org/76.png",
-  "status": "IN_PLAY",
+  "status": "FINISHED",
   "sa": 2,
   "sb": 0
  },
@@ -19,9 +19,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/332.png",
   "logoB": "https://crests.football-data.org/325.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 2,
+  "sb": 1
  },
  {
   "date": "2027-01-01",
@@ -31,9 +31,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/340.png",
   "logoB": "https://crests.football-data.org/715.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 2,
+  "sb": 1
  },
  {
   "date": "2027-01-01",
@@ -43,9 +43,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/387.png",
   "logoB": "https://crests.football-data.org/563.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 1,
+  "sb": 2
  },
  {
   "date": "2027-01-01",
@@ -55,9 +55,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/68.png",
   "logoB": "https://crests.football-data.org/1126.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 3,
+  "sb": 0
  },
  {
   "date": "2027-01-01",
@@ -67,9 +67,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/404.png",
   "logoB": "https://crests.football-data.org/60.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 1,
+  "sb": 2
  },
  {
   "date": "2027-01-01",
@@ -79,9 +79,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/343.png",
   "logoB": "https://crests.football-data.org/1081.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 7,
+  "sb": 1
  },
  {
   "date": "2027-01-01",
@@ -91,9 +91,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/74.png",
   "logoB": "https://crests.football-data.org/70.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 1,
+  "sb": 0
  },
  {
   "date": "2027-01-01",
@@ -103,9 +103,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/346.png",
   "logoB": "https://crests.football-data.org/69.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 0,
+  "sb": 1
  },
  {
   "date": "2027-01-01",
@@ -115,9 +115,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/72.png",
   "logoB": "https://crests.football-data.org/348.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 3,
+  "sb": 1
  },
  {
   "date": "2027-01-01",
@@ -127,9 +127,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/342.png",
   "logoB": "https://crests.football-data.org/59.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 1,
+  "sb": 1
  },
  {
   "date": "2027-01-01",
@@ -139,9 +139,9 @@
   "league": "چامپیۆنشیپ",
   "logoA": "https://crests.football-data.org/328.png",
   "logoB": "https://crests.football-data.org/356.png",
-  "status": "SCHEDULED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 4,
+  "sb": 2
  },
  {
   "date": "2027-01-01",
@@ -151,9 +151,9 @@
   "league": "خولی ئینگلیزی",
   "logoA": "https://crests.football-data.org/341.png",
   "logoB": "https://crests.football-data.org/62.png",
-  "status": "TIMED",
-  "sa": null,
-  "sb": null
+  "status": "FINISHED",
+  "sa": 3,
+  "sb": 1
  },
  {
   "date": "2027-01-02",
